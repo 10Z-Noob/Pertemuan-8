@@ -1,0 +1,1 @@
+"# Pertemuan-8"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/10Z-Noob/Pertemuan-8.gitgit push -u origin main
